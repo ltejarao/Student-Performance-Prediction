@@ -1,0 +1,5 @@
+__pycache__/
+*.pyc
+prediction_history.csv
+student_performance_graph.png
+.vscode/
